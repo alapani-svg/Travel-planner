@@ -1,0 +1,7 @@
+{
+  "name": "travel_planner",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
