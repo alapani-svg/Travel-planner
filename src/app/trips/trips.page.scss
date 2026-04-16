@@ -1,0 +1,36 @@
+ion-card {
+  border-radius: 20px;
+  background-color: #e5f0ff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.trip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.trip-header h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.trip-date {
+  font-size: 12px;
+  color: #778DA9;
+  margin-top: 4px;
+}
+
+.trip-location {
+  font-size: 12px;
+  color: #778DA9;
+}
+
+.trip-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #778DA9;
+  margin-top: 10px;
+}
